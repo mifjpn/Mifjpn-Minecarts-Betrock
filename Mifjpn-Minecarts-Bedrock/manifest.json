@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Wheeled 3D Minecarts & Steel PBR (Bedrock)",
+    "description": "Rotating Flanged Cast-Iron Wheels on All Minecart Entities, 5 Handheld 3D Carts & 256x128 Riveted Steel PBR for Bedrock 26.0+",
+    "uuid": "17ee6b70-b981-57f5-b05e-49d15cee5c59",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1e3e002c-0bee-575e-a80b-62d5d01c98ed",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

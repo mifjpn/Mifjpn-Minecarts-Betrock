@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "hopper_minecart",
+    "metalness_emissive_roughness": "hopper_minecart_mer",
+    "normal": "hopper_minecart_normal"
+  }
+}
