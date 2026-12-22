@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:tnt_minecart",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_wheeled_world_cart"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn_wheeled_world_cart"
+      },
+      "animations": {
+        "roll": "animation.mifjpn_wheeled_world_cart.roll"
+      },
+      "scripts": {
+        "animate": [
+          "roll"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.mifjpn_wheeled_world_cart"
+      ]
+    }
+  }
+}
